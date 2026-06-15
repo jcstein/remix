@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@types/aws-lambda": "^8.10.82",
-    "@remix-run/node": "1.0.5"
+    "@remix-run/node": "2.17.2"
   },
   "peerDependencies": {
     "@architect/architect": "^8.3.7"
