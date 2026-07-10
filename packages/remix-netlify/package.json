@@ -11,7 +11,7 @@
     "url": "https://github.com/remix-run/remix/issues"
   },
   "dependencies": {
-    "@remix-run/node": "1.0.5"
+    "@remix-run/node": "2.17.2"
   },
   "peerDependencies": {
     "@netlify/functions": "^0.7.2"

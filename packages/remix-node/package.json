@@ -11,10 +11,10 @@
     "url": "https://github.com/remix-run/remix/issues"
   },
   "dependencies": {
-    "@remix-run/server-runtime": "1.0.5",
+    "@remix-run/server-runtime": "2.17.5",
     "@types/node-fetch": "^2.5.12",
     "cookie-signature": "^1.1.0",
-    "node-fetch": "^2.6.1",
+    "node-fetch": "^3.3.2",
     "source-map": "^0.7.3"
   },
   "devDependencies": {
